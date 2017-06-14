@@ -1,5 +1,6 @@
 # Deploy Raiden contracts with Truffle. 
 
+https://truffle.readthedocs.io/en/develop/
 ## Settings
 
 migrations/2_deploy_contracts.js  
