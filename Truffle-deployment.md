@@ -1,6 +1,14 @@
 # Deploy Raiden contracts with Truffle. 
 
-https://truffle.readthedocs.io/en/develop/
+https://truffle.readthedocs.io/en/develop/  
+
+    $ truffle init
+
+contracts/ - directory where Truffle expects to find solidity contracts.  
+migrations/ - directory to place scriptable deployment files.   
+test/ - location of test files for testing your application and contracts.   
+truffle.js - your main Truffle configuration file.   
+
 ## Settings
 
 migrations/2_deploy_contracts.js  
@@ -38,5 +46,6 @@ truffle.js
     };
 
 ## Deploy contracts :
-
+    
+    //compile and deploy
     $ truffle migrate --reset
